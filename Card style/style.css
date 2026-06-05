@@ -1,0 +1,89 @@
+*{
+    margin:0;
+    padding:0;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#000000;
+    font-family:Arial, sans-serif;
+}
+
+.card{
+    width:350px;
+    background:white;
+    border-radius:25px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding-bottom:25px;
+   
+}
+
+.cover{
+    width:100%;
+    height:140px;
+    background:#cfe7f2;
+    border-radius:25px 25px 0 0;
+}
+
+.profile{
+    width:110px;
+    height:110px;
+    background:#d9d9d9;
+    border-radius:50%;
+    border:5px solid white;
+    margin-top:-55px;
+}
+
+.name{
+    font-size:32px;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+.bio{
+    text-align:center;
+    color:gray;
+    margin-top:10px;
+    line-height:1.5;
+    padding:0 30px;
+}
+
+.stats{
+    width:85%;
+    border:1px solid #ddd;
+    border-radius:18px;
+    padding:20px;
+    margin-top:30px;
+    display:flex;
+    justify-content:space-around;
+}
+
+.stat{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:5px;
+}
+
+.number{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.label{
+    color:gray;
+}
+
+.social{
+    width:150px;
+    margin-top:25px;
+    display:flex;
+    justify-content:space-between;
+    font-size:28px;
+}

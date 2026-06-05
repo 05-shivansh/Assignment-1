@@ -1,0 +1,231 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.main{
+    
+    background-color: rgb(255, 255, 255);
+    height: 100vh;
+    /* width: 100vw; */
+
+}
+.container{
+   
+    max-width: 1000px;
+    margin: auto;
+}
+.nav{
+    margin-top: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius:2px;
+    
+
+}
+.nav-left{
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+
+}
+.F_btn{
+    padding: 10px 20px;
+    font-weight: bolder;
+    background-color: rgb(242, 255, 0);
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 5px;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+}
+.T_btn{
+    padding: 10px 20px;
+    
+    cursor: pointer;
+    font-weight: bolder;
+    border: 2px solid rgb(255, 255, 255);
+    background-color: rgb(97, 97, 97);
+    border-radius: 5px;
+    color: white;
+}
+.nav-right{
+    display: flex;
+    gap: 20px;
+    
+    justify-content: center;
+    align-items: center;
+    font-size: small;
+}
+.Location{
+    font-weight: bolder;
+    
+}
+.Options{
+    font-weight: bolder;
+    color: rgb(2, 2, 215);
+
+}
+
+.search{
+    
+    
+    
+    max-width: 1200px;
+} 
+.search-login{
+    display: flex;
+    justify-content: space-between;
+    
+    gap: 10px;
+    margin-top: 10px;
+    
+}
+.info{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+.search-bar{
+    cursor: pointer;
+    width: 50vw;
+    padding: 12px;
+    border: 0;
+    position: relative;
+    border-radius: 10px;
+    
+    background-color: rgb(255, 255, 255);
+    color: black;
+    outline: none;
+}
+.search-icon{
+    display: flex;
+    gap: 5px;
+    border-radius: 10px;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 10px;
+}
+.search-icon .svg{
+    margin-top:10px;
+    margin-left: 5px;
+}
+.info{
+    font-weight: bold;
+    display: flex;
+    gap: 30px;
+}
+.items{
+    border-color: black;
+    border-top-width: 2px;
+    
+    border-bottom-width:2px;
+    position: relative;
+    display: flex;
+    padding: 5px;
+    border-radius: 20px;
+   
+    justify-content: space-around;
+    /* align-items: center; */
+}
+.fashion img{
+    margin-top: 10px;
+    margin-left: 10px;
+    width: 45px;
+    height: 25px;
+}
+.fashion1{
+    cursor: pointer;
+    font-size: small;
+    margin-left: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.Products{
+    /* border: 2px solid black; */
+    max-width: 100vw;
+    /* display: flex; */
+    overflow: scroll;
+}
+.spotlight{
+    margin-top: 5px;
+    width: 100vw;
+    padding: 10px;
+    /* border: 2px solid rgb(241, 0, 0); */
+    background-color: orange;
+    border-radius: 10px;
+    position: relative;
+}
+.spotlight h3{
+    /* background-color: orange; */
+    margin-bottom: 5px;
+    /* display: flex; */
+    position: relative;
+}
+.cards{
+    display: flex;
+    /* flex-wrap: wrap;
+     */
+     justify-content: space-evenly;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    
+}
+.card1{
+    /* border: 2px solid black; */
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 20px 50px 10px 20px;
+}
+.card-image{
+    
+    border-radius: 10px;
+}
+.card-image img{
+    /* border: 2px solid black; */
+    border-radius: 5px;
+    width: 100px;
+    height: 140px;
+}
+.card-info{
+    background-color: rgb(226, 226, 226);
+    padding: 10px 25px;
+    border-radius: 10px;    
+}
+.border{
+
+    margin-top: 3px;
+   
+}
+.f1{
+    background-color: black;
+
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 50px;
+    height: 30vh;
+    border-radius: 10px;
+    margin-top: 10px;
+    background-color: black;
+    color: white;
+    /* font-weight: bolder; */
+    font-size: large;
+}
+.about{
+    color: rgb(168, 168, 168);
+
+}
+.help {
+    color: rgb(164, 164, 164);
+}
+.list{
+ color: white;
+ text-decoration: none;
+ list-style: none;
+ font-size: medium;
+ font-weight: bold;
+}
